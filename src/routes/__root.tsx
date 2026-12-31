@@ -36,6 +36,7 @@ export const Route = createRootRoute({
           "Automatize o atendimento, reduza tarefas manuais e aumente as vendas com agentes de IA, sistemas personalizados e automação de processos.",
       },
       { name: "author", content: "Dinâmica Solução" },
+      { name: "impact-site-verification", value: "6a18d081-1f67-4bc5-8be7-d73279963d0e" },
       {
         property: "og:title",
         content: "Dinâmica Solução | Automação, IA e Desenvolvimento de Sistemas",
